@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vocabulary | LINGUORA</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">LINGUORA<span>.</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a class="active" href="vocabulary.html">Vocabulary</a>
+      <a href="practice.html">Practice</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="progress.html">Progress</a>
+    </nav>
+    <select id="languageSelect" aria-label="Choose language">
+      <option value="en">English</option>
+      <option value="te">తెలుగు</option>
+      <option value="hi">हिन्दी</option>
+      <option value="ta">தமிழ்</option>
+    </select>
+  </header>
+
+  <main class="container page-content">
+    <p class="eyebrow">BUILD YOUR WORD POWER</p>
+    <h1 class="page-title">Technical <span>Vocabulary</span></h1>
+    <p class="muted">Learn useful engineering and computer science words.</p>
+
+    <input id="wordSearch" class="search-box"
+      type="search" placeholder="Search a technical word...">
+
+    <div class="vocab-toolbar">
+      <span id="wordCount" class="muted"></span>
+      <span class="small-note">Select a word and mark it as learned.</span>
+    </div>
+
+    <div id="vocabularyGrid" class="vocab-grid"></div>
+  </main>
+  <footer>© 2026 LINGUORA</footer>
+</body>
+</html>

@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Progress | LINGUORA</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">LINGUORA<span>.</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="vocabulary.html">Vocabulary</a>
+      <a href="practice.html">Practice</a>
+      <a href="quiz.html">Quiz</a>
+      <a class="active" href="progress.html">Progress</a>
+    </nav>
+    <select id="languageSelect" aria-label="Choose language">
+      <option value="en">English</option>
+      <option value="te">తెలుగు</option>
+      <option value="hi">हिन्दी</option>
+      <option value="ta">தமிழ்</option>
+    </select>
+  </header>
+
+  <main class="container page-content">
+    <p class="eyebrow">EVERY WORD COUNTS</p>
+    <h1 class="page-title">Your Learning <span>Journey</span></h1>
+    <p class="muted">Your progress is saved in this browser.</p>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span>📚</span>
+        <p>Words mastered</p>
+        <h2 id="totalLearned">0</h2>
+      </div>
+      <div class="stat-card">
+        <span>🎯</span>
+        <p>Today's words</p>
+        <h2 id="todayLearned">0 / 5</h2>
+      </div>
+      <div class="stat-card">
+        <span>🧠</span>
+        <p>Best quiz score</p>
+        <h2 id="bestScore">0</h2>
+      </div>
+    </div>
+
+    <section class="goal-banner progress-banner">
+      <div>
+        <p class="eyebrow">YOUR DAILY TARGET</p>
+        <h2>Five words a day</h2>
+        <p id="goalText">You have learned 0 of 5 words today.</p>
+        <div class="progress-track">
+          <div id="dailyProgress" class="progress-fill"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Words you have learned</h2>
+      <div id="learnedWords" class="learned-list"></div>
+    </section>
+  </main>
+  <footer>© 2026 LINGUORA</footer>
+</body>
+</html>

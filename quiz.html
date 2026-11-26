@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Quiz | LINGUORA</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">LINGUORA<span>.</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="vocabulary.html">Vocabulary</a>
+      <a href="practice.html">Practice</a>
+      <a class="active" href="quiz.html">Quiz</a>
+      <a href="progress.html">Progress</a>
+    </nav>
+    <select id="languageSelect" aria-label="Choose language">
+      <option value="en">English</option>
+      <option value="te">తెలుగు</option>
+      <option value="hi">हिन्दी</option>
+      <option value="ta">தமிழ்</option>
+    </select>
+  </header>
+
+  <main class="container page-content">
+    <p class="eyebrow">TEST WHAT YOU KNOW</p>
+    <h1 class="page-title">Daily <span>Challenge</span></h1>
+    <p class="muted">Choose the correct meaning of each technical word.</p>
+
+    <section class="quiz-card">
+      <div class="quiz-top">
+        <span id="questionNumber">Question 1 of 5</span>
+        <span id="quizScore">Score: 0</span>
+      </div>
+      <div class="progress-track">
+        <div id="quizProgress" class="progress-fill"></div>
+      </div>
+      <h2 id="questionText">What does Algorithm mean?</h2>
+      <div id="quizOptions" class="quiz-options"></div>
+      <p id="quizFeedback" class="status-message" aria-live="polite"></p>
+      <button id="nextQuestion" class="btn primary" disabled>Next Question →</button>
+      <div id="quizResult" class="quiz-result hidden"></div>
+    </section>
+  </main>
+  <footer>© 2026 LINGUORA</footer>
+</body>
+</html>

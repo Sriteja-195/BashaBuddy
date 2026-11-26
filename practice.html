@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speaking Practice | LINGUORA</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">LINGUORA<span>.</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="vocabulary.html">Vocabulary</a>
+      <a class="active" href="practice.html">Practice</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="progress.html">Progress</a>
+    </nav>
+    <select id="languageSelect" aria-label="Choose language">
+      <option value="en">English</option>
+      <option value="te">తెలుగు</option>
+      <option value="hi">हिन्दी</option>
+      <option value="ta">தமிழ்</option>
+    </select>
+  </header>
+
+  <main class="container page-content">
+    <p class="eyebrow">LISTEN · SPEAK · IMPROVE</p>
+    <h1 class="page-title">Pronunciation <span>Studio</span></h1>
+    <p class="muted">Listen to the word, then say it using your microphone.</p>
+
+    <section class="practice-card">
+      <label for="practiceWord">Choose a technical word</label>
+      <select id="practiceWord" class="search-box"></select>
+
+      <div class="word-display">
+        <div class="mic-decoration">🎧</div>
+        <p class="eyebrow">YOUR WORD</p>
+        <h2 id="targetWord">Algorithm</h2>
+        <p id="targetMeaning" class="muted"></p>
+      </div>
+
+      <div class="practice-actions">
+        <button class="btn secondary" id="listenButton">🔊 Listen</button>
+        <button class="btn primary" id="speakButton">🎙️ Start Speaking</button>
+      </div>
+
+      <p id="speechStatus" class="status-message" aria-live="polite">
+        Ready when you are.
+      </p>
+      <div class="score-area">
+        <span class="muted">Pronunciation match</span>
+        <h2 id="matchScore">--</h2>
+        <p id="spokenText" class="muted">Your spoken word will appear here.</p>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 LINGUORA</footer>
+</body>
+</html>
